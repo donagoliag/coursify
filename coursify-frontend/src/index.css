@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #f8f7ff;
+  color: #0f0f0f;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+.jp-OutputArea-output pre,
+.jp-OutputArea-output,
+.jp-RenderedText pre,
+.jp-RenderedText,
+.jp-Cell-outputWrapper,
+.jp-OutputArea-child {
+  background: #ffffff !important;
+  color: #374151 !important;
+}
+
+.jp-RenderedHTMLCommon {
+  color: #374151 !important;
+}
+
+.jp-RenderedHTMLCommon p,
+.jp-RenderedHTMLCommon li {
+  color: #4b5563 !important;
+}
